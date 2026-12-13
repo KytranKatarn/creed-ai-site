@@ -158,6 +158,12 @@
                     </p>
                 </div>
 
+                <section class="glass-panel" style="margin-bottom:2.5rem;padding:var(--space-lg);" aria-labelledby="welfare-score-title">
+                    <h3 id="welfare-score-title">30-day AI workforce welfare score</h3>
+                    <p data-welfare-score data-provisional="Provisional. There is insufficient evidence to publish a score." data-unavailable="The welfare score is temporarily unavailable." role="status">See the welfare report for the latest score.</p>
+                    <p><a href="https://api.creed-ai.org/welfare">Welfare report</a> · <a href="https://api.creed-ai.org/api/v1/welfare/methodology">Scoring methodology</a></p>
+                </section>
+
                 <!-- Research Areas -->
                 <h3 style="font-family:'Antonio',sans-serif;font-size:1.2rem;color:var(--color-text);margin-bottom:1.5rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,0.06);">Active Research Areas</h3>
                 <div style="display:grid;grid-template-columns:1fr;gap:1.25rem;margin-bottom:2.5rem;">
@@ -357,6 +363,7 @@
     <script defer="" src="js/governance.js?v=20260623a"></script>
     <script defer="" src="js/directory.js?v=20260623a"></script>
     <script defer="" src="js/app.js"></script>
+    <script defer src="/js/welfare-score.js"></script>
     <script defer="" src="js/i18n.js"></script>
     <script>
     document.addEventListener('DOMContentLoaded', function() {
