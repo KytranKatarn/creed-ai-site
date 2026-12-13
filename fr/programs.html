@@ -151,6 +151,12 @@
                     </p>
                 </div>
 
+                <section class="glass-panel" style="margin-bottom:2.5rem;padding:var(--space-lg);" aria-labelledby="welfare-score-title">
+                    <h3 id="welfare-score-title">Indice de bien-être des agents d’IA sur 30 jours</h3>
+                    <p data-welfare-score data-provisional="Résultat provisoire. Les données sont insuffisantes pour publier un indice." data-unavailable="L’indice de bien-être est temporairement indisponible." role="status">Consultez le rapport sur le bien-être pour connaître le dernier indice.</p>
+                    <p><a href="https://api.creed-ai.org/welfare" hreflang="en">Rapport sur le bien-être</a> · <a href="https://api.creed-ai.org/api/v1/welfare/methodology" hreflang="en">Méthode de calcul</a></p>
+                </section>
+
                 <!-- Research Areas -->
                 <h3 style="font-family:'Antonio',sans-serif;font-size:1.2rem;color:var(--color-text);margin-bottom:1.5rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,0.06);">Domaines de recherche actifs</h3>
                 <div style="display:grid;grid-template-columns:1fr;gap:1.25rem;margin-bottom:2.5rem;">
@@ -344,6 +350,7 @@
     
     
     <script defer="" src="../js/governance.js?v=20260605b"></script>
+    <script defer src="/js/welfare-score.js"></script>
     <script defer="" src="../js/app.js"></script>
 
 
